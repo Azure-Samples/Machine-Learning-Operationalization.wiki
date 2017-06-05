@@ -8,7 +8,7 @@ To enable logging, use the *-l* parameter when you the create service:
 
 To view the logs:
 
-1. Sign into the Azure portal.
+1. Sign into the [Azure portal](https://portal.azure.com).
 2. Click **More Services**.  
 3. In the search box, type *app insights* and press **Enter**.
 4. From the **Application Insights** search blade, select the Application Insights resource. It is named <your resource group name> with _ins appended.
