@@ -11,4 +11,4 @@ To view the logs:
 1. Sign into the [Azure portal](https://portal.azure.com).
 2. Click **More Services**.  
 3. In the search box, type *app insights* and press **Enter**.
-4. From the **Application Insights** search blade, select the Application Insights resource. It is named <your resource group name> with _ins appended.
+4. From the **Application Insights** search blade, select the Application Insights resource. The name of the service is constructed by taking the resource group name you specified when setting up your machine learning environment and appending "_ins" to it.
