@@ -1,0 +1,14 @@
+Logging uses the [Application Insights](https://docs.microsoft.com/en-us/azure/application-insights/) service. When you run the service, stdin, stdout, and stderr are captured in the log. It takes five to ten minutes for the logs to show up in the portal.
+
+You must have at least contributor access in the subscription your are using for operationalization.
+
+To enable logging, use the *-l* parameter when you the create service:
+
+    az ml service create realtime -f testing.py -m housing.model -s webserviceschema.json -n mytestapp -l
+
+To view the logs:
+
+1. Sign into the Azure portal.
+2. Click **More Services**.  
+3. In the search box, type *app insights* and press **Enter**.
+4. From the **Application Insights** search blade, select the Application Insights resource. It is named <your resource group name> with _ins appended.
