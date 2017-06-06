@@ -8,10 +8,10 @@ You can upload the data to your Azure storage account using any of the following
 
 To find the name of the storage account, open your .amlenvrc file and find the *AML_STORAGE_ACCT_NAME* variable.
 
-The command to create a web service using remote data takes the following form:
+The command to run a web service using remote data takes the following form:
 
-     az ml service create batch -f <myfile>.py --in=--trained-model:<mytrainedmodel> --in=--input-data:<protocol>://<mycluster>.blob.core.windows.net/<mypackages>/<myfile>.csv --out=--output-data -v -n <myservicename> 
+     az ml service run batch --in=--input-data:<protocol>://<mycluster>.blob.core.windows.net/<mypackages>/<myfile>.csv --out=--output-data:<mycluster>.blob.core.windows.net/<mypackages>/<myfile> -v -n <myservicename>
 
 The following is an example CLI command to run a service using data stored in a private Azure blob:
 
-     az ml service create batch -f batch_score.py --in=--trained-model:food_inspection.model --in=--input-data:https://myk8sclusterstor.blob.core.windows.net/amlbdpackages/food_inspections2.csv --out=--output-data -v -n foodinspector 
+     az ml service run batch --in=--input-data:https://myk8sclusterstor.blob.core.windows.net/amlbdpackages/food_inspections2.csv --out=--output-data:wasbs://amlbdpackages@myk8sclusterstor.blob.core.windows.net/output.parquet -v -n foodinspector
