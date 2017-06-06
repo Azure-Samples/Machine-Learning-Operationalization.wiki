@@ -8,6 +8,10 @@ You can upload the model to your azure storage account using any of the followin
 
 To find the name of the storage account, open your .amlenvrc file and find the *AML_STORAGE_ACCT_NAME* variable.
 
+The command to create a web service using remote data takes the following form:
+
+     az ml service create batch -f <myfile>.py --in=--trained-model:<mytrainedmodel> --in=--input-data:<protocol>://<mycluster>.blob.core.windows.net/<mypackages>/<myfile>.csv --out=--output-data -v -n <myservicename> 
+
 The following is an example CLI command to create a service using a model stored in a private Azure blob:
 
     az ml service create realtime -r cntk-py -f driver.py -m https://donsubuncli06012017stor.blob.core.windows.net/models/resnet.dnn -n cntksrvc2
