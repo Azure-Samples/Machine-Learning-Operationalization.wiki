@@ -10,7 +10,7 @@ To find the name of the storage account, open your .amlenvrc file and find the *
 
 The command to create a web service using remote data takes the following form:
 
-     az ml service create batch -f <myfile>.py --in=--trained-model:<mytrainedmodel> --in=--input-data:<protocol>://<mycluster>.blob.core.windows.net/<;mypackages>/<;myfile>.csv --out=--output-data -v -n <myservice> 
+     az ml service create batch -f <myfile>.py --in=--trained-model:<mytrainedmodel> --in=--input-data:<protocol>://<mycluster>.blob.core.windows.net/<mypackages>/<myfile>.csv --out=--output-data -v -n <myservicename> 
 
 The following is an example CLI command to run a service using data stored in a private Azure blob:
 
