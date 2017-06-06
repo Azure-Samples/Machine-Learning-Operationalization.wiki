@@ -5,3 +5,7 @@ Welcome to the Machine-Learning-Operationalization wiki!
 [How to enable logging](https://github.com/Azure/Machine-Learning-Operationalization/wiki/How-to-enable-logging)
 
 [How to operationalize a remotely stored model](https://github.com/Azure/Machine-Learning-Operationalization/wiki/How-to-operationalize-a-remotely-stored-model)
+
+[How to use a remotely stored data in a batch service call](https://github.com/Azure/Machine-Learning-Operationalization/wiki/How-to-use-a-remotely-stored-data-in-a-batch-service-call)
+
+
