@@ -11,3 +11,5 @@ To find the name of the storage account, open your .amlenvrc file and find the *
 The following is an example CLI command to create a service using a model stored in a private Azure blob:
 
     az ml service create realtime -r cntk-py -f driver.py -m https://donsubuncli06012017stor.blob.core.windows.net/models/resnet.dnn -n cntksrvc2
+
+You can specify either a https or wasb url to the model.
