@@ -8,4 +8,6 @@ Welcome to the Machine-Learning-Operationalization wiki!
 
 [How to use a remotely stored data in a batch service call](https://github.com/Azure/Machine-Learning-Operationalization/wiki/How-to-use-a-remotely-stored-data-in-a-batch-service-call)
 
+[Installing the machine learning operationalization stack on Ubuntu Linux](https://github.com/Azure/Machine-Learning-Operationalization/wiki/_new)
+
 
