@@ -1,3 +1,5 @@
+Machine Learning operationalization supports deploying models using the following Machine Learning frameworks: SparkML, CNTK, and Python.
+
 SSH into your system and perform the following steps:
 
 1. Install the appropriate prerequisites for the Azure CLI: 
@@ -25,8 +27,6 @@ SSH into your system and perform the following steps:
 6. Install the Machine Learning CLI:
     
     sudo pip install azure-cli-ml --upgrade
-
-Machine Learning operationalization supports deploying models using the following Machine Learning frameworks: SparkML, Spark, CNTK, and Python.
 
 When developing code you are to operationalizing a model as a webservice, you should use the version of [Python](https://www.python.org/) that matches the version in which your image will run:
 
