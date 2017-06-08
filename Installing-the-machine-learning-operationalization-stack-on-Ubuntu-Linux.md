@@ -10,7 +10,7 @@ SSH into your system and perform the following steps:
     
     $ sudo apt-get install python-pip
 
-3. Install Docker community edition. To operationalize models on your local machine, you must install Docker. If you are only operationalizing the models in cluster mode, you can skip this step.
+3. Install Docker community edition. To operationalize models on your local machine, you must install Docker. If you are only operationalizing the models in cluster mode, you can skip step 3, 4, and 5.
 
     [Docker Community Edition for Ubuntu](https://store.docker.com/editions/community/docker-ce-server-ubuntu)
 
