@@ -14,5 +14,7 @@ Welcome to the Machine-Learning-Operationalization wiki!
 
 [How to use a remotely stored data in a batch service call](https://github.com/Azure/Machine-Learning-Operationalization/wiki/How-to-use-a-remotely-stored-data-in-a-batch-service-call)
 
+[Operationalizing Batch Processing of Machine Learning Models on Azure (Preview)](https://github.com/Azure/Machine-Learning-Operationalization/wiki/Operationalizing-Batch-Processing-of-Machine-Learning-Models-on-Azure-(Preview))
+
 
 
