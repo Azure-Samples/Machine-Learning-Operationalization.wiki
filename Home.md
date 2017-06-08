@@ -2,6 +2,12 @@ Welcome to the Machine-Learning-Operationalization wiki!
 
 ## Contents
 
+### Getting started
+
+[Installing the machine learning operationalization stack on Ubuntu Linux](https://github.com/Azure/Machine-Learning-Operationalization/wiki/_new)
+
+## How to
+
 [How to enable logging](https://github.com/Azure/Machine-Learning-Operationalization/wiki/How-to-enable-logging)
 
 [How to operationalize a remotely stored model](https://github.com/Azure/Machine-Learning-Operationalization/wiki/How-to-operationalize-a-remotely-stored-model)
