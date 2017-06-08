@@ -4,7 +4,7 @@ Welcome to the Machine-Learning-Operationalization wiki!
 
 ### Getting started
 
-[Installing the machine learning operationalization stack on Ubuntu Linux](https://github.com/Azure/Machine-Learning-Operationalization/wiki/_new)
+[Installing the machine learning operationalization stack on Ubuntu Linux](https://github.com/Azure/Machine-Learning-Operationalization/wiki/Installing-the-machine-learning-operationalization-stack-on-Ubuntu-Linux)
 
 ### How to
 
