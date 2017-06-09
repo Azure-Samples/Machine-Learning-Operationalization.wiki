@@ -1,0 +1,52 @@
+Machine Learning operationalization supports deploying models using the following Machine Learning frameworks: SparkML, CNTK, and Python.
+
+## Installation
+
+Sign in to your system and perform the following steps:
+
+1. Install the Azure CLI:
+
+    pip install azure-cli
+
+2. Install the Machine Learning CLI component:
+
+    pip install azure-cli-ml --upgrade
+
+When developing code you are to operationalizing a model as a web service, you should use the version of [Python](https://www.python.org/) that matches the version in which your image will run:
+
+* For PySpark solutions, you must use Python 2.7. 
+* For all other solutions, use Python 3.5. 
+
+If you develop and test locally with other Python versions, you could encounter unexpected behavior when you publish a web service.
+
+## Set up the Azure Machine Learning environment
+
+The environment setup command creates the following resources for you:
+
+* A resource group
+* A storage account
+* An Azure Container Registry (ACR)
+* A Kubernetes deployment on an Azure Container Service (ACS) cluster
+* Application insights
+
+**NOTE**: The following items when completing the environment setup:
+
+* You will be prompted to sign in to Azure. To sign in, use a web browser to open the page https://aka.ms/devicelogin and enter the provided code to authenticate.
+* During the authentication process you will be prompted for an account to authenticate with. Use the account under which you created the DSVM.
+* When the sign in is complete your subscription information will be presented and you will be prompted whether you wish to continue with the selected account.
+
+To setup the AML environment, on either Windows or Linux, run the following command:
+
+    az ml env setup -k
+    
+The resource group, storage account, and ACR are created quickly. The ACS deployment can take some time. Once the setup command has finished setting up the resource group, storage account, and ACR, it outputs environment export commands for the AML CLI environment. 
+
+The setup command saves a file in your home directory that contains commands to configure your environment. You must run these commands before you use the Azure Machine Learning CLI to operationalize your models.
+
+The environment set commands are saved to:
+
+    C:\users\<user name>\.amlenvrc
+    
+To temporarily set the environment commands, rename the ```.amlenvrc``` file to ```amlenvrc.cmd``` and run it at the command prompt.
+
+To set them permanently, open your **Control Panel** and click **System**. Next, clcik **Advanced System Settings** and select the **Advanced** tab. Click **Environment Variables** and add the each of the variables to the **Systems variables**.
