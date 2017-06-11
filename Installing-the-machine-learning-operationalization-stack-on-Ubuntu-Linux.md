@@ -28,7 +28,7 @@ SSH into your system and perform the following steps:
     
     sudo pip install azure-cli-ml --upgrade
 
-When developing code you are to operationalizing a model as a webservice, you should use the version of [Python](https://www.python.org/) that matches the version in which your image will run:
+When developing code to operationale a model as a webservice, you should use the version of [Python](https://www.python.org/) that matches the version in which your image will run:
 
 * For PySpark solutions, you must use Python 2.7. 
 * For all other solutions, use Python 3.5. 
