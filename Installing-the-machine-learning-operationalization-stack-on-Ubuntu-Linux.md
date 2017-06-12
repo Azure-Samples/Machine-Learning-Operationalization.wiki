@@ -1,4 +1,4 @@
-Machine Learning operationalization supports deploying models using the following Machine Learning frameworks: SparkML, CNTK, and Python.
+Azure Machine Learning operationalization supports deploying models using the following Machine Learning frameworks: SparkML, CNTK, and Python.
 
 SSH into your system and perform the following steps:
 
@@ -24,7 +24,7 @@ SSH into your system and perform the following steps:
  
     sudo pip install azure-cli
 
-6. Install the Machine Learning CLI:
+6. Install the Azure Machine Learning CLI:
     
     sudo pip install azure-cli-ml --upgrade
 
@@ -33,9 +33,9 @@ When developing code to operationale a model as a webservice, you should use the
 * For PySpark solutions, you must use Python 2.7. 
 * For all other solutions, use Python 3.5. 
 
-Python 2.7 is the default version of Python and is run when you invoke Python from the command line.  Python 3.x is installed on Ubuntu and is invoked runing python3 at the command line. 
+Python 2.7 is the default version of Python and is run when you invoke Python from the command line.  Python 3.x is installed on Ubuntu and is invoked by running python3 at the command line. 
 
-For example, to compile a script file.py using Pythong 3 you issue the command:
+For example, to compile a script file.py using Python 3 you issue the command:
 python3 file.py
 
 To invoke python3 when you type python on the terminal, you can use an alias. To add a new alias, open your ~/.bash_aliases file and add the following:
@@ -51,7 +51,7 @@ source ~/.bash_aliases
 ```
 ## Set up the Azure Machine Learning environment
 
-The environment setup command creates the following resources for you:
+The environment setup command creates the following resources in your subscription:
 
 * A resource group
 * A storage account
