@@ -8,6 +8,9 @@ Welcome to the Machine-Learning-Operationalization wiki!
 
 [Installing the operationalization stack on Windows 10 or Windows Server](https://github.com/Azure/Machine-Learning-Operationalization/wiki/Installing-the-operationalization-stack-on-Windows-10-or-Windows-Server)
 
+[Installing the machine learning operationalization stack on the head node of an HDInsight cluster
+](https://github.com/Azure/Machine-Learning-Operationalization/wiki/Installing-the-machine-learning-operationalization-stack-on-the-head-node-of-an-HDInsight-cluster)
+
 ### How to
 
 [How to enable logging](https://github.com/Azure/Machine-Learning-Operationalization/wiki/How-to-enable-logging)
