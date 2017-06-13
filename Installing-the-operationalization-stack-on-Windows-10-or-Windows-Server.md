@@ -1,4 +1,4 @@
-Machine Learning operationalization supports deploying models using the following Machine Learning frameworks: SparkML, CNTK, and Python.
+Azure Machine Learning operationalization supports deploying models using the following Machine Learning frameworks: SparkML, CNTK, and Python.
 
 ## Installation
 
@@ -8,7 +8,7 @@ Sign in to your system and perform the following steps:
 
     pip install azure-cli
 
-2. Install the Machine Learning CLI component:
+2. Install the Azure Machine Learning CLI component:
 
     pip install azure-cli-ml --upgrade
 
@@ -21,7 +21,7 @@ If you develop and test locally with other Python versions, you could encounter 
 
 ## Set up the Azure Machine Learning environment
 
-The environment setup command creates the following resources for you:
+The environment setup command creates the following resources in your subscription:
 
 * A resource group
 * A storage account
