@@ -21,5 +21,7 @@ Welcome to the Machine-Learning-Operationalization wiki!
 
 [Operationalizing Batch Processing of Machine Learning Models on Azure (Preview)](https://github.com/Azure/Machine-Learning-Operationalization/wiki/Operationalizing-Batch-Processing-of-Machine-Learning-Models-on-Azure-(Preview))
 
+[How to scale operationalization on your ACS cluster](https://github.com/Azure/Machine-Learning-Operationalization/wiki/How-to-scale-operationalization-on-your-ACS-cluster)
+
 
 
